@@ -1,7 +1,7 @@
-Macro snapshot — 2026-12-03 (flat-curve)
+Macro snapshot — 2026-12-04 (flat-curve)
   10Y Treasury: 5.07% (+0.01)
   2Y Treasury: 4.86% (+0.02)
-  10Y-2Y spread: 0.21% (-0.01)
+  10Y-2Y spread: 0.22% (+0.01)
   Fed funds rate: 3.88% (+0.0)
   Unemployment: 4.1% (-0.1)
 FRED data · not investment advice · arkenlabs.eu
