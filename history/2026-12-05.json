@@ -1,19 +1,19 @@
 {
   "service": "macro_snapshot",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T10:59:40+00:00",
+  "generated_at": "2026-12-05T03:33:09+00:00",
   "status": "partial",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "indicators": [
       {
         "id": "DGS10",
         "label": "10Y Treasury",
         "unit": "%",
-        "value": 5.07,
+        "value": 5.08,
         "change": 0.01,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "curve": false
       },
       {
@@ -21,8 +21,8 @@
         "label": "2Y Treasury",
         "unit": "%",
         "value": 4.86,
-        "change": 0.02,
-        "as_of": "2026-12-02",
+        "change": 0.0,
+        "as_of": "2026-12-03",
         "curve": false
       },
       {
@@ -30,8 +30,8 @@
         "label": "10Y-2Y spread",
         "unit": "%",
         "value": 0.22,
-        "change": 0.01,
-        "as_of": "2026-12-03",
+        "change": 0.0,
+        "as_of": "2026-12-04",
         "curve": true
       },
       {
@@ -47,9 +47,9 @@
         "id": "UNRATE",
         "label": "Unemployment",
         "unit": "%",
-        "value": 4.1,
+        "value": 4.0,
         "change": -0.1,
-        "as_of": "2026-10-01",
+        "as_of": "2026-11-01",
         "curve": false
       }
     ],
@@ -59,10 +59,6 @@
       "DGS10": {
         "label": "10Y Treasury",
         "points": [
-          [
-            "2026-07-24",
-            4.69
-          ],
           [
             "2026-07-27",
             4.65
@@ -418,16 +414,16 @@
           [
             "2026-12-02",
             5.07
+          ],
+          [
+            "2026-12-03",
+            5.08
           ]
         ]
       },
       "T10Y2Y": {
         "label": "10Y-2Y spread",
         "points": [
-          [
-            "2026-07-27",
-            0.34
-          ],
           [
             "2026-07-28",
             0.35
@@ -782,6 +778,10 @@
           ],
           [
             "2026-12-03",
+            0.22
+          ],
+          [
+            "2026-12-04",
             0.22
           ]
         ]
