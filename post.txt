@@ -1,7 +1,7 @@
-Macro snapshot — 2026-12-12 (flat-curve)
-  10Y Treasury: 4.93% (+0.01)
-  2Y Treasury: 4.78% (+0.0)
-  10Y-2Y spread: 0.14% (-0.01)
+Macro snapshot — 2026-12-15 (flat-curve)
+  10Y Treasury: 4.88% (-0.05)
+  2Y Treasury: 4.74% (-0.04)
+  10Y-2Y spread: 0.14% (+0.0)
   Fed funds rate: 3.88% (+0.0)
   Unemployment: 4.0% (-0.1)
   CPI (YoY): 3.7%
