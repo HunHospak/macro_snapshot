@@ -1,4 +1,4 @@
-Macro snapshot — 2026-12-25 (flat-curve)
+Macro snapshot — 2026-12-26 (flat-curve)
   10Y Treasury: 5.02% (+0.0)
   2Y Treasury: 4.85% (-0.01)
   10Y-2Y spread: 0.19% (+0.02)
