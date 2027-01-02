@@ -1,4 +1,4 @@
-Macro snapshot — 2027-01-01 (flat-curve)
+Macro snapshot — 2027-01-02 (flat-curve)
   10Y Treasury: 5.06% (-0.01)
   2Y Treasury: 4.83% (-0.02)
   10Y-2Y spread: 0.23% (+0.0)
